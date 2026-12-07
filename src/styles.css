@@ -1,0 +1,56 @@
+@import 'tailwindcss' source(none);
+@source '../index.html';
+@source '../experience-section.js';
+@source '../components';
+@source '../src';
+@plugin '@tailwindcss/forms';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --color-brand-black: #0d0d0d;
+  --color-brand-dark: #141414;
+  --color-brand-gray: #7a7a7a;
+  --color-brand-light: #f8f9fa;
+  --color-brand-border: #e5e5e5;
+}
+
+/* StaggeredMenu: its fixed layer covers the screen, so let clicks through to the
+   page; the page header already shows the brand, so hide the component's logo. */
+.sm-scope {
+  pointer-events: none;
+}
+.sm-scope .echo-menu .sm-logo {
+  visibility: hidden;
+}
+/* Line the button up with the hero header row (header height = 71/741 of the width, see index.html). */
+.sm-scope .echo-menu .staggered-menu-header {
+  --u: calc(min(100vw, 1440px) / 741);
+  padding: max(19px, calc(35.5 * var(--u) - 17px)) max(20px, calc(35.5 * var(--u))) 0;
+}
+.sm-scope .echo-menu .sm-toggle {
+  padding: 0.7em 1.1em;
+  border: 1px solid #e2e2e2;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.08);
+}
+
+/* Tailwind v3 compatibility: the page was written for v3, where borders
+   default to a light gray instead of currentColor. */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}

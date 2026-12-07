@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#ececec"/>
+<line x1="400" y1="80" x2="520" y2="60" stroke="#bdbdbd" stroke-width="2"/><line x1="400" y1="80" x2="470" y2="170" stroke="#bdbdbd" stroke-width="2"/><line x1="400" y1="80" x2="560" y2="200" stroke="#bdbdbd" stroke-width="2"/><line x1="400" y1="80" x2="380" y2="210" stroke="#bdbdbd" stroke-width="2"/><line x1="520" y1="60" x2="470" y2="170" stroke="#bdbdbd" stroke-width="2"/><line x1="520" y1="60" x2="560" y2="200" stroke="#bdbdbd" stroke-width="2"/><line x1="520" y1="60" x2="380" y2="210" stroke="#bdbdbd" stroke-width="2"/><line x1="470" y1="170" x2="560" y2="200" stroke="#bdbdbd" stroke-width="2"/><line x1="470" y1="170" x2="380" y2="210" stroke="#bdbdbd" stroke-width="2"/><line x1="560" y1="200" x2="380" y2="210" stroke="#bdbdbd" stroke-width="2"/><circle cx="400" cy="80" r="14" fill="#0d0d0d"/><circle cx="520" cy="60" r="14" fill="#0d0d0d"/><circle cx="470" cy="170" r="14" fill="#0d0d0d"/><circle cx="560" cy="200" r="14" fill="#0d0d0d"/><circle cx="380" cy="210" r="14" fill="#0d0d0d"/>
+<g fill="#0d0d0d" font-family="Helvetica Neue, Arial, sans-serif" font-weight="900" letter-spacing="-2"><text x="40" y="300" font-size="70">MMAR</text></g>
+<g fill="#0d0d0d" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="2">
+<text x="40" y="60">MULTIPLE MODEL AGENT SYSTEM</text><text x="40" y="366" opacity=".55">PYTHON  LLMS  AGENTIC AI</text></g>
+</svg>

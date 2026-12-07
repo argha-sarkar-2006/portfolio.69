@@ -138,9 +138,9 @@ export async function initExperienceSection() {
       if (currentProgress < 0.30) {
         hudPhase.textContent = "ORIGIN & FOUNDATIONS";
       } else if (currentProgress < 0.65) {
-        hudPhase.textContent = "SELF-DIRECTED LEARNING";
+        hudPhase.textContent = "EDUCATION";
       } else {
-        hudPhase.textContent = "FREELANCE / INDEPENDENT";
+        hudPhase.textContent = "BUILDING";
       }
     }
 

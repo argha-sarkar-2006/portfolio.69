@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#ececec"/>
+<line x1="330" y1="40" x2="560" y2="40" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="62" x2="523" y2="62" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="84" x2="486" y2="84" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="106" x2="449" y2="106" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="128" x2="412" y2="128" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="150" x2="525" y2="150" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="172" x2="488" y2="172" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="194" x2="451" y2="194" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/><line x1="330" y1="216" x2="414" y2="216" stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"/>
+<g fill="#0d0d0d" font-family="Helvetica Neue, Arial, sans-serif" font-weight="900" letter-spacing="-2"><text x="40" y="250" font-size="70">MAIL</text><text x="40" y="320" font-size="70">AUTOMATION</text></g>
+<g fill="#0d0d0d" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="2">
+<text x="40" y="60">PYTHON SCRIPT</text><text x="40" y="366" opacity=".55">SEND · SCHEDULE · REPEAT</text></g>
+</svg>
